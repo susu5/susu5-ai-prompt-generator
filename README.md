@@ -1,6 +1,6 @@
 ![SUSU5 提示词工作台。按上次的标准，上次是哪一版？](assets/cover.png)
 
-<p align="center"><strong><a href="https://susu5.cn/desktop/v1/SUSU5-Tauri-2.0.9-x64.msi">下载 Windows 桌面版 2.0.9</a></strong>　·　<a href="https://susu5.cn/prompt/">打开工作台</a>　·　<a href="https://susu5.cn/prompt/?collection=all#/library/community">逛逛社区词库</a>　·　<a href="https://susu5.cn/downloads/">下载与安装</a>　·　<a href="https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/desktop-v2.0.9">更新日志</a></p>
+<p align="center"><strong><a href="https://susu5.cn/desktop/v1/SUSU5-Tauri-2.0.10-x64.msi">下载 Windows 桌面版 2.0.10</a></strong>　·　<a href="https://susu5.cn/prompt/">打开工作台</a>　·　<a href="https://susu5.cn/prompt/?collection=all#/library/community">逛逛社区词库</a>　·　<a href="https://susu5.cn/downloads/">下载与安装</a>　·　<a href="https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/desktop-v2.0.10">更新日志</a></p>
 
 每周都要写一份读书会通知。上次改了好几轮，AI 终于记住了「不要替我编报名时间」「别问孩子的个人信息」「家长群里只发 180 字」。
 
@@ -50,23 +50,25 @@
 
 以上为工作台实际页面，使用演示业务资料。版本示例包含三个客户端生成的测试稿。
 
-## Windows 桌面版 2.0.9
+## Windows 桌面版 2.0.10
 
 **把好用的提示词，留给下一次。**
 
 说出你的想法，让 AI 问清细节，写成提示词。把满意的版本存进项目，下次打开就能接着改。
 
-**[下载 Windows 桌面版 2.0.9](https://susu5.cn/desktop/v1/SUSU5-Tauri-2.0.9-x64.msi)**　·　[GitHub 安装包](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/desktop-v2.0.9/SUSU5-Tauri-2.0.9-x64.msi)　·　[更新日志](https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/desktop-v2.0.9)
+**[下载 Windows 桌面版 2.0.10](https://susu5.cn/desktop/v1/SUSU5-Tauri-2.0.10-x64.msi)**　·　[GitHub 安装包](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/desktop-v2.0.10/SUSU5-Tauri-2.0.10-x64.msi)　·　[更新日志](https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/desktop-v2.0.10)
 
-Windows x64 · MSI · 52.8 MB　｜　其他 AI 客户端请用 [技能包 3.2.3](https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/v3.2.3)
+Windows x64 · MSI · 52.9 MB　｜　其他 AI 客户端请用 [技能包 3.2.3](https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/v3.2.3)
 
 ### 这次更新了什么
 
-**Codex 断开后，提交时自动重连。** 空闲 30 分钟后，客户端会提示「提交时重连 Codex」。直接提交新需求，工作台会在原窗口恢复连接并继续处理，保留输入和附件。
+**更改保存位置时，能看到每一步。** 打开「设置 → 数据与备份 → 更改位置」，文件夹选择框会显示在工作台前面。取消选择后，工作台继续使用原来的文件夹。
 
-- 登录过期时，先登录本机 Codex，再点「重试本步」。
-- 取消的请求不会补发。若上一条请求的受理状态不明，工作台会提示先核对结果。
-- 更新助手可识别桌面版的本机连接服务。
+- 修复了选择框被遮挡、界面一直显示「处理中」的问题，也避免了重复弹窗。
+- 迁移时显示复制和核对进度。项目、事项、历史版本、收藏、草稿、附件和备份一起迁移。
+- 核对通过后才切换到新位置。原文件夹会保留，目标位置已有的资料不会被覆盖。
+
+2.0.9 的自动重连功能继续保留。看到「提交时重连 Codex」，直接提交需求即可。
 
 ### 安装和升级
 
@@ -76,7 +78,7 @@ Windows x64 · MSI · 52.8 MB　｜　其他 AI 客户端请用 [技能包 3.2.3
 
 **从旧版升级**　2.0.7 及以上版本可以打开「设置 → 更新」，检查更新并选择「备份并安装」。手动安装时，先导出完整备份，从系统托盘退出旧版，再用原 Windows 账户运行 MSI。
 
-[查看安装说明与完整性校验值](https://susu5.cn/downloads/#install)　·　[下载 SHA-256 校验文件](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/desktop-v2.0.9/SUSU5-Tauri-2.0.9-x64.msi.sha256)
+[查看安装说明与完整性校验值](https://susu5.cn/downloads/#install)　·　[下载 SHA-256 校验文件](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/desktop-v2.0.10/SUSU5-Tauri-2.0.10-x64.msi.sha256)
 
 ### 给工作台换个风格
 
