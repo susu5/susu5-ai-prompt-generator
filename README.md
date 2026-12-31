@@ -1,12 +1,51 @@
-![SUSU5 提示词工作台。按上次的标准，上次是哪一版？](assets/cover.png)
+# SUSU5 提示词工作台
 
-<p align="center"><strong><a href="https://susu5.cn/prompt/">打开工作台</a></strong>　 ·　 <a href="https://susu5.cn/prompt/?collection=all#/library/community">逛逛社区词库</a>　 ·　 <a href="https://susu5.cn/downloads/">下载与安装</a>　 ·　 <a href="https://github.com/susu5/susu5-ai-prompt-generator/releases/latest">最新版本</a></p>
+**把好用的提示词，留给下一次。**
 
-每周都要写一份读书会通知。上次改了好几轮，AI 终于记住了「不要替我编报名时间」「别问孩子的个人信息」「家长群里只发 180 字」。
+说出你的想法，让 AI 问清细节，写成提示词。把满意的版本存进项目，下次打开就能接着改。
 
-这周，报名满额了。我想加一句候补说明，却得先从一长串对话里找出上次能用的那一版。
+**[下载 Windows 桌面版 2.0.9](https://susu5.cn/desktop/v1/SUSU5-Tauri-2.0.9-x64.msi)**　·　[GitHub 安装包](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/desktop-v2.0.9/SUSU5-Tauri-2.0.9-x64.msi)　·　[更新日志](https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/desktop-v2.0.9)　·　[在线体验](https://susu5.cn/prompt/)　·　[社区词库](https://susu5.cn/prompt/?collection=all#/library/community)
 
-**我做 SUSU5，就是想让反复打磨过的提示词，下次还能接着用。**
+Windows x64 · MSI · 52.8 MB　｜　其他 AI 客户端请用 [技能包 3.2.3](https://github.com/susu5/susu5-ai-prompt-generator/releases/tag/v3.2.3)
+
+![多彩漫游 · 山丘探险家](assets/desktop-2.0.9/roam-day.png)
+
+## 这次更新了什么
+
+**Codex 断开后，提交时自动重连。** 空闲 30 分钟后，客户端会提示「提交时重连 Codex」。直接提交新需求，工作台会在原窗口恢复连接并继续处理，保留输入和附件。
+
+- 登录过期时，先登录本机 Codex，再点「重试本步」。
+- 取消的请求不会补发。若上一条请求的受理状态不明，工作台会提示先核对结果。
+- 更新助手可识别桌面版的本机连接服务。
+
+## 安装和升级
+
+1. 下载 Windows x64 的 MSI 文件，双击安装。桌面版自带 Node.js，运行窗口需要 Microsoft Edge WebView2。
+2. 首次打开时，选择资料文件夹。已有资料可选择原文件夹或它的上一级，核对位置和记录数量后继续。
+3. 要使用本机 Codex，请先安装并登录 Codex。也可在模型设置里配置自己的 API。使用 AI 功能时，相关输入和所选资料会发送给当前模型。
+
+**从旧版升级**　2.0.7 及以上版本可以打开「设置 → 更新」，检查更新并选择「备份并安装」。手动安装时，先导出完整备份，从系统托盘退出旧版，再用原 Windows 账户运行 MSI。
+
+[查看安装说明与完整性校验值](https://susu5.cn/downloads/#install)　·　[下载 SHA-256 校验文件](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/desktop-v2.0.9/SUSU5-Tauri-2.0.9-x64.msi.sha256)
+
+## 给工作台换个风格
+
+多种主题可选，支持浅色和深色模式，也可以换上自己的背景图。以下为桌面客户端实拍。
+
+| 浅色 | 深色 |
+| --- | --- |
+| ![多彩漫游 · 山丘探险家](assets/desktop-2.0.9/roam-day.png) | ![多彩漫游 · 星夜观测员](assets/desktop-2.0.9/roam-night.png) |
+| ![卡牌书桌 · 蝶羽鎏光](assets/desktop-2.0.9/deck-day.png) | ![卡牌书桌 · 星轨金狐](assets/desktop-2.0.9/deck-night.png) |
+| ![专注工作台 · 竹影书房](assets/desktop-2.0.9/focus-day.png) | ![专注工作台 · 蓝调静湖](assets/desktop-2.0.9/focus-night.png) |
+
+## 怎么开始写提示词
+
+- **一句话描述**　写下要做的事，让 AI 追问遗漏的细节。
+- **填写需求卡**　准备好目标、对象、参考资料和限制，核对后再生成。
+- **优化已有提示词**　粘贴原稿，或从项目里引用上次的版本，说明这次想调整什么。
+
+<details>
+<summary>查看读书会通知、会议纪要等使用示例和网页版界面</summary>
 
 ## 同一个项目，留住每次改过的地方
 
@@ -50,12 +89,13 @@
 
 以上为工作台实际页面，使用演示业务资料。版本示例包含三个客户端生成的测试稿。
 
-## 怎么开始
+</details>
 
-- **先用网页**　[打开工作台](https://susu5.cn/prompt/)，选择保存位置。浏览、关键词搜索、填空、复制和收藏都可以直接使用。
-- **使用 AI**　在「设置 → 模型设置」复制连接指令，发给有本机命令权限的 AI 客户端。首次安装按提示确认，之后可说「打开 SUSU5 工作台」。Windows 客户端会直接在默认浏览器打开本机工作台。启动器会等待页面确认，短时间内重复启动时，支持复用的客户端会沿用已连接的标签页。可在「设置 → 模型设置 → 连接诊断」查看通道状态和模型是否已回复。需要当前对话持续处理时，请保持客户端任务运行。也可在本机工作台配置自己的 API。选中的材料会提交给所连接的模型。
-- **离线安装**　[下载统一安装包](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/v3.2.3/SUSU5-v3.2.3.zip)，解压后阅读使用说明。统一安装器需要 Node.js 18+，本机归档需要 Python 3.10+。其他客户端见[分版下载](https://susu5.cn/downloads/)。
-- **保存与归档**　开启自动保存后，工作台生成的提示词直接进入历史。外部成稿需有授权来源提供文件或回执。要让 AI 定期归类，在「同步 → 在 Codex 启用定时归档」复制指令并在 Codex 确认。工作台不会自动读取所有聊天。
-- **换电脑**　在「设置 → 数据与备份」导出完整 ZIP，在新电脑选择文件夹再导入。网页和客户端各自保存，暂不跨设备自动同步。备份包含已保存的附件原件，请妥善保管。
+## 网页版和其他客户端
 
-本仓库用于产品介绍、版本公告和安装包下载。请在 [Releases](https://github.com/susu5/susu5-ai-prompt-generator/releases) 中选择安装包，GitHub 自动生成的 Source code 压缩包只包含本仓库的介绍材料。
+- **网页版**　[打开工作台](https://susu5.cn/prompt/)。浏览词库、关键词搜索、填空、复制和收藏可以直接使用。AI 功能需要连接可用模型。
+- **技能包 3.2.3**　[下载统一技能包](https://github.com/susu5/susu5-ai-prompt-generator/releases/download/v3.2.3/SUSU5-v3.2.3.zip) 或 [按客户端选择](https://susu5.cn/downloads/#clients)。解压后按随包说明在本机任务中连接。统一安装器需要 Node.js 18+，本机归档需要 Python 3.10+。在当前对话中逐轮处理时，请保持任务运行。
+- **保存与归档**　开启自动保存后，工作台生成的提示词会存入历史。外部成稿只从授权来源归档。如需定期归类，可在「同步 → 在 Codex 启用定时归档」里复制指令并在 Codex 确认。
+- **换电脑**　通过「设置 → 数据与备份」导出完整备份，再在新电脑上导入。网页和客户端分别保存，切换时不会自动合并。备份包含附件原件，请妥善保管。
+
+本仓库用于产品介绍、版本公告和安装包下载。请在 [Releases](https://github.com/susu5/susu5-ai-prompt-generator/releases) 中选择 Windows MSI 或客户端技能包。GitHub 自动生成的 Source code 压缩包只包含本仓库的介绍材料。
